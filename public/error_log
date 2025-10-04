@@ -1,0 +1,2 @@
+[16-May-2024 13:31:41 ASIA/KOLKATA] PHP Fatal error:  Cannot redeclare App\Http\Controllers\AdminController::editcompany() in /home4/bazarcom/public_html/shakshisteel/app/Http/Controllers/AdminController.php on line 2242
+[23-May-2024 17:34:07 ASIA/KOLKATA] PHP Fatal error:  Cannot redeclare App\Http\Controllers\AdminController::delivery() in /home4/bazarcom/public_html/shakshisteel/app/Http/Controllers/AdminController.php on line 3173
